@@ -1,0 +1,702 @@
+{
+  "meta": {
+    "source": "план квартиры чертёж.jpg",
+    "image_size": [
+      465,
+      380
+    ],
+    "processing_time_seconds": 0.117
+  },
+  "walls": [
+    {
+      "id": "w1",
+      "points": [
+        [
+          26,
+          292
+        ],
+        [
+          15,
+          15
+        ]
+      ],
+      "thickness": 12
+    },
+    {
+      "id": "w2",
+      "points": [
+        [
+          279,
+          230
+        ],
+        [
+          276,
+          146
+        ]
+      ],
+      "thickness": 3
+    },
+    {
+      "id": "w3",
+      "points": [
+        [
+          403,
+          333
+        ],
+        [
+          403,
+          13
+        ]
+      ],
+      "thickness": 7
+    },
+    {
+      "id": "w4",
+      "points": [
+        [
+          299,
+          292
+        ],
+        [
+          299,
+          23
+        ]
+      ],
+      "thickness": 11
+    },
+    {
+      "id": "w5",
+      "points": [
+        [
+          205,
+          112
+        ],
+        [
+          205,
+          26
+        ]
+      ],
+      "thickness": 3
+    },
+    {
+      "id": "w6",
+      "points": [
+        [
+          102,
+          105
+        ],
+        [
+          105,
+          26
+        ]
+      ],
+      "thickness": 2
+    },
+    {
+      "id": "w7",
+      "points": [
+        [
+          365,
+          209
+        ],
+        [
+          369,
+          164
+        ]
+      ],
+      "thickness": 2
+    },
+    {
+      "id": "w8",
+      "points": [
+        [
+          330,
+          236
+        ],
+        [
+          336,
+          174
+        ]
+      ],
+      "thickness": 10
+    },
+    {
+      "id": "w9",
+      "points": [
+        [
+          334,
+          65
+        ],
+        [
+          390,
+          50
+        ]
+      ]
+    },
+    {
+      "id": "w10",
+      "points": [
+        [
+          26,
+          111
+        ],
+        [
+          402,
+          94
+        ]
+      ],
+      "thickness": 19
+    },
+    {
+      "id": "w11",
+      "points": [
+        [
+          88,
+          188
+        ],
+        [
+          209,
+          183
+        ]
+      ],
+      "thickness": 5
+    },
+    {
+      "id": "w12",
+      "points": [
+        [
+          17,
+          13
+        ],
+        [
+          382,
+          12
+        ]
+      ],
+      "thickness": 16
+    },
+    {
+      "id": "w13",
+      "points": [
+        [
+          171,
+          326
+        ],
+        [
+          411,
+          326
+        ]
+      ],
+      "thickness": 5
+    },
+    {
+      "id": "w14",
+      "points": [
+        [
+          15,
+          292
+        ],
+        [
+          317,
+          292
+        ]
+      ],
+      "thickness": 13
+    },
+    {
+      "id": "w15",
+      "points": [
+        [
+          27,
+          136
+        ],
+        [
+          288,
+          136
+        ]
+      ],
+      "thickness": 10
+    },
+    {
+      "id": "w16",
+      "points": [
+        [
+          15,
+          231
+        ],
+        [
+          145,
+          231
+        ]
+      ],
+      "thickness": 3
+    },
+    {
+      "id": "w17",
+      "points": [
+        [
+          140,
+          271
+        ],
+        [
+          172,
+          271
+        ]
+      ]
+    },
+    {
+      "id": "w18",
+      "points": [
+        [
+          28,
+          249
+        ],
+        [
+          172,
+          251
+        ]
+      ]
+    },
+    {
+      "id": "w19",
+      "points": [
+        [
+          55,
+          41
+        ],
+        [
+          370,
+          52
+        ]
+      ],
+      "thickness": 11
+    },
+    {
+      "id": "w20",
+      "points": [
+        [
+          185,
+          267
+        ],
+        [
+          222,
+          271
+        ]
+      ]
+    },
+    {
+      "id": "w21",
+      "points": [
+        [
+          74,
+          100
+        ],
+        [
+          81,
+          136
+        ]
+      ]
+    }
+  ],
+  "doors": [
+    {
+      "id": "d1",
+      "type": "door",
+      "subtype": "swing",
+      "bbox": [
+        15,
+        35,
+        126,
+        126
+      ],
+      "center": [
+        78,
+        98
+      ],
+      "confidence": 0.7
+    },
+    {
+      "id": "d2",
+      "type": "door",
+      "subtype": "swing",
+      "bbox": [
+        20,
+        140,
+        68,
+        68
+      ],
+      "center": [
+        54,
+        174
+      ],
+      "confidence": 0.7
+    },
+    {
+      "id": "d3",
+      "type": "door",
+      "subtype": "swing",
+      "bbox": [
+        205,
+        31,
+        86,
+        86
+      ],
+      "center": [
+        248,
+        74
+      ],
+      "confidence": 0.7
+    },
+    {
+      "id": "d4",
+      "type": "door",
+      "subtype": "swing",
+      "bbox": [
+        331,
+        189,
+        46,
+        46
+      ],
+      "center": [
+        354,
+        212
+      ],
+      "confidence": 0.7
+    }
+  ],
+  "windows": [
+    {
+      "id": "win1",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        315,
+        327,
+        88,
+        4
+      ],
+      "center": [
+        359,
+        329
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "win2",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        183,
+        327,
+        125,
+        4
+      ],
+      "center": [
+        245,
+        329
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "win3",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        141,
+        269,
+        33,
+        3
+      ],
+      "center": [
+        157,
+        270
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "win4",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        339,
+        268,
+        31,
+        3
+      ],
+      "center": [
+        354,
+        269
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "win5",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        140,
+        253,
+        34,
+        4
+      ],
+      "center": [
+        157,
+        255
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "win6",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        80,
+        244,
+        32,
+        6
+      ],
+      "center": [
+        96,
+        247
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "win7",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        33,
+        244,
+        44,
+        6
+      ],
+      "center": [
+        55,
+        247
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "win8",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        366,
+        209,
+        3,
+        39
+      ],
+      "center": [
+        367,
+        228
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "win9",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        338,
+        208,
+        3,
+        38
+      ],
+      "center": [
+        339,
+        227
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "win10",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        175,
+        204,
+        31,
+        3
+      ],
+      "center": [
+        190,
+        205
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "win11",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        372,
+        191,
+        4,
+        57
+      ],
+      "center": [
+        374,
+        219
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "win12",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        175,
+        184,
+        38,
+        6
+      ],
+      "center": [
+        194,
+        187
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "win13",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        337,
+        162,
+        33,
+        4
+      ],
+      "center": [
+        353,
+        164
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "win14",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        125,
+        112,
+        43,
+        6
+      ],
+      "center": [
+        146,
+        115
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "win15",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        34,
+        106,
+        35,
+        4
+      ],
+      "center": [
+        51,
+        108
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "win16",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        237,
+        94,
+        35,
+        4
+      ],
+      "center": [
+        254,
+        96
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "win17",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        31,
+        90,
+        38,
+        3
+      ],
+      "center": [
+        50,
+        91
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "win18",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        138,
+        64,
+        34,
+        4
+      ],
+      "center": [
+        155,
+        66
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "win19",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        337,
+        47,
+        55,
+        6
+      ],
+      "center": [
+        364,
+        50
+      ],
+      "confidence": 0.6
+    }
+  ],
+  "rooms": [
+    {
+      "id": "room1",
+      "polygon": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          379
+        ],
+        [
+          464,
+          379
+        ],
+        [
+          464,
+          0
+        ]
+      ],
+      "area_pixels": 175856.0,
+      "centroid": [
+        232,
+        189
+      ],
+      "label": null
+    }
+  ]
+}

@@ -1,0 +1,750 @@
+{
+  "meta": {
+    "source": "2D floor plan black white.png",
+    "image_size": [
+      768,
+      579
+    ],
+    "processing_time_seconds": 0.247
+  },
+  "walls": [
+    {
+      "id": "w1",
+      "points": [
+        [
+          180,
+          554
+        ],
+        [
+          178,
+          488
+        ]
+      ],
+      "thickness": 2
+    },
+    {
+      "id": "w2",
+      "points": [
+        [
+          763,
+          563
+        ],
+        [
+          753,
+          66
+        ]
+      ],
+      "thickness": 11
+    },
+    {
+      "id": "w3",
+      "points": [
+        [
+          514,
+          563
+        ],
+        [
+          509,
+          32
+        ]
+      ],
+      "thickness": 11
+    },
+    {
+      "id": "w4",
+      "points": [
+        [
+          610,
+          553
+        ],
+        [
+          609,
+          385
+        ]
+      ],
+      "thickness": 2
+    },
+    {
+      "id": "w5",
+      "points": [
+        [
+          542,
+          530
+        ],
+        [
+          542,
+          386
+        ]
+      ],
+      "thickness": 2
+    },
+    {
+      "id": "w6",
+      "points": [
+        [
+          421,
+          556
+        ],
+        [
+          421,
+          510
+        ]
+      ],
+      "thickness": 2
+    },
+    {
+      "id": "w7",
+      "points": [
+        [
+          298,
+          275
+        ],
+        [
+          300,
+          31
+        ]
+      ],
+      "thickness": 11
+    },
+    {
+      "id": "w8",
+      "points": [
+        [
+          470,
+          509
+        ],
+        [
+          471,
+          420
+        ]
+      ],
+      "thickness": 4
+    },
+    {
+      "id": "w9",
+      "points": [
+        [
+          242,
+          553
+        ],
+        [
+          243,
+          503
+        ]
+      ]
+    },
+    {
+      "id": "w10",
+      "points": [
+        [
+          3,
+          564
+        ],
+        [
+          14,
+          66
+        ]
+      ],
+      "thickness": 18
+    },
+    {
+      "id": "w11",
+      "points": [
+        [
+          373,
+          556
+        ],
+        [
+          375,
+          510
+        ]
+      ],
+      "thickness": 2
+    },
+    {
+      "id": "w12",
+      "points": [
+        [
+          101,
+          551
+        ],
+        [
+          105,
+          488
+        ]
+      ]
+    },
+    {
+      "id": "w13",
+      "points": [
+        [
+          722,
+          555
+        ],
+        [
+          736,
+          365
+        ]
+      ],
+      "thickness": 14
+    },
+    {
+      "id": "w14",
+      "points": [
+        [
+          30,
+          491
+        ],
+        [
+          71,
+          454
+        ]
+      ],
+      "thickness": 2
+    },
+    {
+      "id": "w15",
+      "points": [
+        [
+          469,
+          422
+        ],
+        [
+          497,
+          420
+        ]
+      ],
+      "thickness": 2
+    },
+    {
+      "id": "w16",
+      "points": [
+        [
+          299,
+          148
+        ],
+        [
+          516,
+          136
+        ]
+      ],
+      "thickness": 13
+    },
+    {
+      "id": "w17",
+      "points": [
+        [
+          372,
+          229
+        ],
+        [
+          448,
+          225
+        ]
+      ]
+    },
+    {
+      "id": "w18",
+      "points": [
+        [
+          3,
+          78
+        ],
+        [
+          760,
+          68
+        ]
+      ],
+      "thickness": 22
+    },
+    {
+      "id": "w19",
+      "points": [
+        [
+          19,
+          490
+        ],
+        [
+          750,
+          481
+        ]
+      ],
+      "thickness": 49
+    },
+    {
+      "id": "w20",
+      "points": [
+        [
+          299,
+          30
+        ],
+        [
+          503,
+          28
+        ]
+      ],
+      "thickness": 2
+    },
+    {
+      "id": "w21",
+      "points": [
+        [
+          5,
+          530
+        ],
+        [
+          611,
+          528
+        ]
+      ],
+      "thickness": 33
+    },
+    {
+      "id": "w22",
+      "points": [
+        [
+          577,
+          309
+        ],
+        [
+          751,
+          309
+        ]
+      ],
+      "thickness": 2
+    },
+    {
+      "id": "w23",
+      "points": [
+        [
+          5,
+          555
+        ],
+        [
+          761,
+          565
+        ]
+      ],
+      "thickness": 18
+    },
+    {
+      "id": "w24",
+      "points": [
+        [
+          512,
+          386
+        ],
+        [
+          598,
+          388
+        ]
+      ],
+      "thickness": 16
+    },
+    {
+      "id": "w25",
+      "points": [
+        [
+          588,
+          317
+        ],
+        [
+          625,
+          358
+        ]
+      ],
+      "thickness": 2
+    }
+  ],
+  "doors": [
+    {
+      "id": "d1",
+      "type": "door",
+      "subtype": "opening",
+      "bbox": [
+        627,
+        64,
+        53,
+        6
+      ],
+      "center": [
+        653,
+        67
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "d2",
+      "type": "door",
+      "subtype": "opening",
+      "bbox": [
+        183,
+        64,
+        54,
+        6
+      ],
+      "center": [
+        210,
+        67
+      ],
+      "confidence": 0.6
+    }
+  ],
+  "windows": [
+    {
+      "id": "win1",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        22,
+        528,
+        74,
+        3
+      ],
+      "center": [
+        59,
+        529
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "win2",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        193,
+        517,
+        41,
+        4
+      ],
+      "center": [
+        213,
+        519
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "win3",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        278,
+        502,
+        51,
+        6
+      ],
+      "center": [
+        303,
+        505
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "win4",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        564,
+        61,
+        121,
+        3
+      ],
+      "center": [
+        624,
+        62
+      ],
+      "confidence": 0.6
+    }
+  ],
+  "rooms": [
+    {
+      "id": "room1",
+      "polygon": [
+        [
+          378,
+          514
+        ],
+        [
+          378,
+          541
+        ],
+        [
+          382,
+          542
+        ],
+        [
+          380,
+          545
+        ],
+        [
+          378,
+          545
+        ],
+        [
+          378,
+          551
+        ],
+        [
+          382,
+          551
+        ],
+        [
+          384,
+          548
+        ],
+        [
+          390,
+          548
+        ],
+        [
+          391,
+          551
+        ],
+        [
+          420,
+          551
+        ],
+        [
+          421,
+          550
+        ],
+        [
+          421,
+          514
+        ],
+        [
+          417,
+          514
+        ],
+        [
+          415,
+          517
+        ],
+        [
+          413,
+          516
+        ],
+        [
+          408,
+          517
+        ],
+        [
+          407,
+          514
+        ]
+      ],
+      "area_pixels": 1530.0,
+      "centroid": [
+        399,
+        532
+      ],
+      "label": null,
+      "room_type": "toilet",
+      "classification_confidence": 0.7,
+      "classification_reasoning": "Очень маленькая квадратная (1530 px²)",
+      "geometry": {
+        "aspect_ratio": 1.16,
+        "compactness": 0.642,
+        "solidity": 0.962,
+        "num_vertices": 18,
+        "is_rectangular": false,
+        "adjacent_doors": 0,
+        "adjacent_windows": 0
+      }
+    },
+    {
+      "id": "room2",
+      "polygon": [
+        [
+          501,
+          418
+        ],
+        [
+          502,
+          422
+        ],
+        [
+          500,
+          424
+        ],
+        [
+          477,
+          424
+        ],
+        [
+          477,
+          468
+        ],
+        [
+          474,
+          471
+        ],
+        [
+          477,
+          468
+        ],
+        [
+          501,
+          468
+        ],
+        [
+          506,
+          473
+        ],
+        [
+          504,
+          475
+        ],
+        [
+          473,
+          475
+        ],
+        [
+          473,
+          511
+        ],
+        [
+          469,
+          513
+        ],
+        [
+          469,
+          419
+        ],
+        [
+          473,
+          418
+        ],
+        [
+          475,
+          422
+        ],
+        [
+          477,
+          418
+        ]
+      ],
+      "area_pixels": 976.0,
+      "centroid": [
+        478,
+        457
+      ],
+      "label": null,
+      "room_type": "hallway",
+      "classification_confidence": 0.64,
+      "classification_reasoning": "Узкая форма (aspect_ratio=2.6)",
+      "geometry": {
+        "aspect_ratio": 2.57,
+        "compactness": 0.121,
+        "solidity": 0.362,
+        "num_vertices": 17,
+        "is_rectangular": false,
+        "adjacent_doors": 0,
+        "adjacent_windows": 0
+      }
+    },
+    {
+      "id": "room3",
+      "polygon": [
+        [
+          306,
+          35
+        ],
+        [
+          310,
+          136
+        ],
+        [
+          327,
+          133
+        ],
+        [
+          328,
+          138
+        ],
+        [
+          395,
+          139
+        ],
+        [
+          398,
+          133
+        ],
+        [
+          504,
+          135
+        ],
+        [
+          504,
+          67
+        ],
+        [
+          509,
+          65
+        ],
+        [
+          505,
+          63
+        ],
+        [
+          505,
+          35
+        ]
+      ],
+      "area_pixels": 19628.5,
+      "centroid": [
+        405,
+        84
+      ],
+      "label": null,
+      "room_type": "living_room",
+      "classification_confidence": 0.8,
+      "classification_reasoning": "Самая большая комната (19628 px²)",
+      "geometry": {
+        "aspect_ratio": 1.95,
+        "compactness": 0.667,
+        "solidity": 0.964,
+        "num_vertices": 11,
+        "is_rectangular": false,
+        "adjacent_doors": 0,
+        "adjacent_windows": 0
+      }
+    }
+  ],
+  "quality_metrics": {
+    "coverage": {
+      "wall_coverage_percent": 5.76,
+      "room_coverage_percent": 0.0
+    },
+    "density": {
+      "wall_density": 14.3458,
+      "feature_density": 2.0
+    },
+    "geometry": {
+      "walls": {
+        "avg_length": 255.2,
+        "min_length": 28.1,
+        "max_length": 757.1
+      },
+      "rooms": {
+        "avg_area": 0.0,
+        "min_area": 0,
+        "max_area": 0
+      }
+    },
+    "consistency": {
+      "rooms_with_doors": 0,
+      "rooms_without_doors": 3,
+      "isolated_walls": 0
+    },
+    "quality": {
+      "score": 42.3,
+      "grade": "D (Плохо)"
+    },
+    "warnings": [
+      "Низкое покрытие стен: 5.8%",
+      "Низкое покрытие комнатами: 0.0%",
+      "3 комнат без обнаруженных дверей"
+    ]
+  }
+}

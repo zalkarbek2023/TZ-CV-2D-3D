@@ -1,0 +1,1930 @@
+{
+  "meta": {
+    "source": "architectural floor plan.jpg",
+    "image_size": [
+      800,
+      600
+    ],
+    "processing_time_seconds": 0.118
+  },
+  "walls": [
+    {
+      "id": "w1",
+      "points": [
+        [
+          550,
+          427
+        ],
+        [
+          546,
+          340
+        ]
+      ],
+      "thickness": 4
+    },
+    {
+      "id": "w2",
+      "points": [
+        [
+          197,
+          533
+        ],
+        [
+          192,
+          298
+        ]
+      ],
+      "thickness": 5
+    },
+    {
+      "id": "w3",
+      "points": [
+        [
+          64,
+          303
+        ],
+        [
+          61,
+          70
+        ]
+      ],
+      "thickness": 4
+    },
+    {
+      "id": "w4",
+      "points": [
+        [
+          768,
+          425
+        ],
+        [
+          764,
+          106
+        ]
+      ],
+      "thickness": 14
+    },
+    {
+      "id": "w5",
+      "points": [
+        [
+          42,
+          574
+        ],
+        [
+          42,
+          79
+        ]
+      ],
+      "thickness": 8
+    },
+    {
+      "id": "w6",
+      "points": [
+        [
+          166,
+          257
+        ],
+        [
+          166,
+          59
+        ]
+      ],
+      "thickness": 3
+    },
+    {
+      "id": "w7",
+      "points": [
+        [
+          94,
+          539
+        ],
+        [
+          94,
+          418
+        ]
+      ],
+      "thickness": 3
+    },
+    {
+      "id": "w8",
+      "points": [
+        [
+          138,
+          283
+        ],
+        [
+          138,
+          224
+        ]
+      ],
+      "thickness": 4
+    },
+    {
+      "id": "w9",
+      "points": [
+        [
+          20,
+          311
+        ],
+        [
+          20,
+          97
+        ]
+      ]
+    },
+    {
+      "id": "w10",
+      "points": [
+        [
+          343,
+          403
+        ],
+        [
+          343,
+          284
+        ]
+      ]
+    },
+    {
+      "id": "w11",
+      "points": [
+        [
+          792,
+          387
+        ],
+        [
+          792,
+          348
+        ]
+      ]
+    },
+    {
+      "id": "w12",
+      "points": [
+        [
+          613,
+          222
+        ],
+        [
+          613,
+          133
+        ]
+      ]
+    },
+    {
+      "id": "w13",
+      "points": [
+        [
+          571,
+          240
+        ],
+        [
+          571,
+          83
+        ]
+      ],
+      "thickness": 7
+    },
+    {
+      "id": "w14",
+      "points": [
+        [
+          318,
+          396
+        ],
+        [
+          318,
+          354
+        ]
+      ]
+    },
+    {
+      "id": "w15",
+      "points": [
+        [
+          238,
+          532
+        ],
+        [
+          247,
+          168
+        ]
+      ],
+      "thickness": 13
+    },
+    {
+      "id": "w16",
+      "points": [
+        [
+          639,
+          424
+        ],
+        [
+          643,
+          307
+        ]
+      ],
+      "thickness": 3
+    },
+    {
+      "id": "w17",
+      "points": [
+        [
+          409,
+          423
+        ],
+        [
+          420,
+          106
+        ]
+      ],
+      "thickness": 10
+    },
+    {
+      "id": "w18",
+      "points": [
+        [
+          282,
+          575
+        ],
+        [
+          301,
+          378
+        ]
+      ],
+      "thickness": 16
+    },
+    {
+      "id": "w19",
+      "points": [
+        [
+          523,
+          356
+        ],
+        [
+          527,
+          343
+        ]
+      ],
+      "thickness": 3
+    },
+    {
+      "id": "w20",
+      "points": [
+        [
+          379,
+          372
+        ],
+        [
+          410,
+          361
+        ]
+      ]
+    },
+    {
+      "id": "w21",
+      "points": [
+        [
+          593,
+          118
+        ],
+        [
+          632,
+          106
+        ]
+      ]
+    },
+    {
+      "id": "w22",
+      "points": [
+        [
+          47,
+          328
+        ],
+        [
+          107,
+          313
+        ]
+      ],
+      "thickness": 2
+    },
+    {
+      "id": "w23",
+      "points": [
+        [
+          542,
+          206
+        ],
+        [
+          728,
+          160
+        ]
+      ],
+      "thickness": 13
+    },
+    {
+      "id": "w24",
+      "points": [
+        [
+          714,
+          209
+        ],
+        [
+          745,
+          202
+        ]
+      ]
+    },
+    {
+      "id": "w25",
+      "points": [
+        [
+          341,
+          212
+        ],
+        [
+          383,
+          204
+        ]
+      ]
+    },
+    {
+      "id": "w26",
+      "points": [
+        [
+          701,
+          253
+        ],
+        [
+          745,
+          246
+        ]
+      ]
+    },
+    {
+      "id": "w27",
+      "points": [
+        [
+          199,
+          192
+        ],
+        [
+          555,
+          138
+        ]
+      ],
+      "thickness": 11
+    },
+    {
+      "id": "w28",
+      "points": [
+        [
+          54,
+          322
+        ],
+        [
+          226,
+          296
+        ]
+      ],
+      "thickness": 16
+    },
+    {
+      "id": "w29",
+      "points": [
+        [
+          371,
+          194
+        ],
+        [
+          458,
+          184
+        ]
+      ]
+    },
+    {
+      "id": "w30",
+      "points": [
+        [
+          730,
+          192
+        ],
+        [
+          778,
+          187
+        ]
+      ]
+    },
+    {
+      "id": "w31",
+      "points": [
+        [
+          644,
+          312
+        ],
+        [
+          700,
+          307
+        ]
+      ]
+    },
+    {
+      "id": "w32",
+      "points": [
+        [
+          360,
+          358
+        ],
+        [
+          415,
+          354
+        ]
+      ],
+      "thickness": 5
+    },
+    {
+      "id": "w33",
+      "points": [
+        [
+          81,
+          151
+        ],
+        [
+          734,
+          129
+        ]
+      ],
+      "thickness": 26
+    },
+    {
+      "id": "w34",
+      "points": [
+        [
+          47,
+          314
+        ],
+        [
+          768,
+          296
+        ]
+      ],
+      "thickness": 68
+    },
+    {
+      "id": "w35",
+      "points": [
+        [
+          41,
+          212
+        ],
+        [
+          798,
+          194
+        ]
+      ],
+      "thickness": 58
+    },
+    {
+      "id": "w36",
+      "points": [
+        [
+          47,
+          235
+        ],
+        [
+          726,
+          228
+        ]
+      ],
+      "thickness": 40
+    },
+    {
+      "id": "w37",
+      "points": [
+        [
+          154,
+          388
+        ],
+        [
+          627,
+          384
+        ]
+      ],
+      "thickness": 23
+    },
+    {
+      "id": "w38",
+      "points": [
+        [
+          42,
+          182
+        ],
+        [
+          584,
+          178
+        ]
+      ],
+      "thickness": 48
+    },
+    {
+      "id": "w39",
+      "points": [
+        [
+          78,
+          576
+        ],
+        [
+          285,
+          575
+        ]
+      ],
+      "thickness": 7
+    },
+    {
+      "id": "w40",
+      "points": [
+        [
+          282,
+          108
+        ],
+        [
+          767,
+          106
+        ]
+      ],
+      "thickness": 29
+    },
+    {
+      "id": "w41",
+      "points": [
+        [
+          47,
+          259
+        ],
+        [
+          763,
+          258
+        ]
+      ],
+      "thickness": 61
+    },
+    {
+      "id": "w42",
+      "points": [
+        [
+          88,
+          37
+        ],
+        [
+          660,
+          37
+        ]
+      ],
+      "thickness": 12
+    },
+    {
+      "id": "w43",
+      "points": [
+        [
+          173,
+          186
+        ],
+        [
+          210,
+          186
+        ]
+      ]
+    },
+    {
+      "id": "w44",
+      "points": [
+        [
+          405,
+          424
+        ],
+        [
+          767,
+          425
+        ]
+      ],
+      "thickness": 7
+    },
+    {
+      "id": "w45",
+      "points": [
+        [
+          48,
+          332
+        ],
+        [
+          622,
+          336
+        ]
+      ],
+      "thickness": 20
+    },
+    {
+      "id": "w46",
+      "points": [
+        [
+          174,
+          356
+        ],
+        [
+          436,
+          358
+        ]
+      ],
+      "thickness": 14
+    },
+    {
+      "id": "w47",
+      "points": [
+        [
+          58,
+          283
+        ],
+        [
+          764,
+          294
+        ]
+      ],
+      "thickness": 47
+    },
+    {
+      "id": "w48",
+      "points": [
+        [
+          256,
+          77
+        ],
+        [
+          41,
+          60
+        ]
+      ],
+      "thickness": 8
+    },
+    {
+      "id": "w49",
+      "points": [
+        [
+          298,
+          280
+        ],
+        [
+          700,
+          308
+        ]
+      ],
+      "thickness": 27
+    },
+    {
+      "id": "w50",
+      "points": [
+        [
+          332,
+          175
+        ],
+        [
+          610,
+          218
+        ]
+      ],
+      "thickness": 8
+    },
+    {
+      "id": "w51",
+      "points": [
+        [
+          210,
+          312
+        ],
+        [
+          409,
+          343
+        ]
+      ],
+      "thickness": 4
+    },
+    {
+      "id": "w52",
+      "points": [
+        [
+          41,
+          223
+        ],
+        [
+          692,
+          337
+        ]
+      ],
+      "thickness": 41
+    },
+    {
+      "id": "w53",
+      "points": [
+        [
+          596,
+          261
+        ],
+        [
+          207,
+          175
+        ]
+      ],
+      "thickness": 24
+    },
+    {
+      "id": "w54",
+      "points": [
+        [
+          52,
+          261
+        ],
+        [
+          479,
+          348
+        ]
+      ],
+      "thickness": 33
+    },
+    {
+      "id": "w55",
+      "points": [
+        [
+          191,
+          223
+        ],
+        [
+          247,
+          236
+        ]
+      ]
+    },
+    {
+      "id": "w56",
+      "points": [
+        [
+          91,
+          25
+        ],
+        [
+          122,
+          37
+        ]
+      ]
+    },
+    {
+      "id": "w57",
+      "points": [
+        [
+          302,
+          373
+        ],
+        [
+          304,
+          403
+        ]
+      ]
+    }
+  ],
+  "doors": [
+    {
+      "id": "d1",
+      "type": "door",
+      "subtype": "swing",
+      "bbox": [
+        523,
+        261,
+        122,
+        122
+      ],
+      "center": [
+        584,
+        322
+      ],
+      "confidence": 0.7
+    },
+    {
+      "id": "d2",
+      "type": "door",
+      "subtype": "swing",
+      "bbox": [
+        46,
+        204,
+        148,
+        148
+      ],
+      "center": [
+        120,
+        278
+      ],
+      "confidence": 0.7
+    },
+    {
+      "id": "d3",
+      "type": "door",
+      "subtype": "swing",
+      "bbox": [
+        643,
+        257,
+        126,
+        126
+      ],
+      "center": [
+        706,
+        320
+      ],
+      "confidence": 0.7
+    },
+    {
+      "id": "d4",
+      "type": "door",
+      "subtype": "swing",
+      "bbox": [
+        242,
+        140,
+        156,
+        156
+      ],
+      "center": [
+        320,
+        218
+      ],
+      "confidence": 0.7
+    },
+    {
+      "id": "d5",
+      "type": "door",
+      "subtype": "swing",
+      "bbox": [
+        408,
+        108,
+        136,
+        136
+      ],
+      "center": [
+        476,
+        176
+      ],
+      "confidence": 0.7
+    },
+    {
+      "id": "d6",
+      "type": "door",
+      "subtype": "swing",
+      "bbox": [
+        311,
+        131,
+        146,
+        146
+      ],
+      "center": [
+        384,
+        204
+      ],
+      "confidence": 0.7
+    },
+    {
+      "id": "d7",
+      "type": "door",
+      "subtype": "swing",
+      "bbox": [
+        584,
+        106,
+        156,
+        156
+      ],
+      "center": [
+        662,
+        184
+      ],
+      "confidence": 0.7
+    },
+    {
+      "id": "d8",
+      "type": "door",
+      "subtype": "swing",
+      "bbox": [
+        166,
+        138,
+        144,
+        144
+      ],
+      "center": [
+        238,
+        210
+      ],
+      "confidence": 0.7
+    },
+    {
+      "id": "d9",
+      "type": "door",
+      "subtype": "swing",
+      "bbox": [
+        282,
+        288,
+        112,
+        112
+      ],
+      "center": [
+        338,
+        344
+      ],
+      "confidence": 0.7
+    },
+    {
+      "id": "d10",
+      "type": "door",
+      "subtype": "swing",
+      "bbox": [
+        398,
+        182,
+        132,
+        132
+      ],
+      "center": [
+        464,
+        248
+      ],
+      "confidence": 0.7
+    },
+    {
+      "id": "d11",
+      "type": "door",
+      "subtype": "swing",
+      "bbox": [
+        512,
+        190,
+        84,
+        84
+      ],
+      "center": [
+        554,
+        232
+      ],
+      "confidence": 0.7
+    },
+    {
+      "id": "d12",
+      "type": "door",
+      "subtype": "swing",
+      "bbox": [
+        508,
+        112,
+        104,
+        104
+      ],
+      "center": [
+        560,
+        164
+      ],
+      "confidence": 0.7
+    },
+    {
+      "id": "d13",
+      "type": "door",
+      "subtype": "swing",
+      "bbox": [
+        144,
+        32,
+        144,
+        144
+      ],
+      "center": [
+        216,
+        104
+      ],
+      "confidence": 0.7
+    },
+    {
+      "id": "d14",
+      "type": "door",
+      "subtype": "swing",
+      "bbox": [
+        44,
+        176,
+        88,
+        88
+      ],
+      "center": [
+        88,
+        220
+      ],
+      "confidence": 0.7
+    },
+    {
+      "id": "d15",
+      "type": "door",
+      "subtype": "swing",
+      "bbox": [
+        197,
+        279,
+        86,
+        86
+      ],
+      "center": [
+        240,
+        322
+      ],
+      "confidence": 0.7
+    },
+    {
+      "id": "d16",
+      "type": "door",
+      "subtype": "swing",
+      "bbox": [
+        655,
+        211,
+        102,
+        102
+      ],
+      "center": [
+        706,
+        262
+      ],
+      "confidence": 0.7
+    },
+    {
+      "id": "d17",
+      "type": "door",
+      "subtype": "swing",
+      "bbox": [
+        134,
+        188,
+        104,
+        104
+      ],
+      "center": [
+        186,
+        240
+      ],
+      "confidence": 0.7
+    },
+    {
+      "id": "d18",
+      "type": "door",
+      "subtype": "swing",
+      "bbox": [
+        318,
+        208,
+        88,
+        88
+      ],
+      "center": [
+        362,
+        252
+      ],
+      "confidence": 0.7
+    },
+    {
+      "id": "d19",
+      "type": "door",
+      "subtype": "swing",
+      "bbox": [
+        685,
+        149,
+        66,
+        66
+      ],
+      "center": [
+        718,
+        182
+      ],
+      "confidence": 0.7
+    },
+    {
+      "id": "d20",
+      "type": "door",
+      "subtype": "swing",
+      "bbox": [
+        350,
+        280,
+        80,
+        80
+      ],
+      "center": [
+        390,
+        320
+      ],
+      "confidence": 0.7
+    },
+    {
+      "id": "d21",
+      "type": "door",
+      "subtype": "swing",
+      "bbox": [
+        348,
+        342,
+        68,
+        68
+      ],
+      "center": [
+        382,
+        376
+      ],
+      "confidence": 0.7
+    },
+    {
+      "id": "d22",
+      "type": "door",
+      "subtype": "swing",
+      "bbox": [
+        19,
+        255,
+        70,
+        70
+      ],
+      "center": [
+        54,
+        290
+      ],
+      "confidence": 0.7
+    },
+    {
+      "id": "d23",
+      "type": "door",
+      "subtype": "swing",
+      "bbox": [
+        212,
+        246,
+        44,
+        44
+      ],
+      "center": [
+        234,
+        268
+      ],
+      "confidence": 0.7
+    }
+  ],
+  "windows": [
+    {
+      "id": "win1",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        79,
+        570,
+        158,
+        7
+      ],
+      "center": [
+        158,
+        573
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "win2",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        109,
+        553,
+        31,
+        3
+      ],
+      "center": [
+        124,
+        554
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "win3",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        193,
+        502,
+        3,
+        31
+      ],
+      "center": [
+        194,
+        517
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "win4",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        234,
+        481,
+        6,
+        53
+      ],
+      "center": [
+        237,
+        507
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "win5",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        99,
+        481,
+        6,
+        47
+      ],
+      "center": [
+        102,
+        504
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "win6",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        92,
+        455,
+        3,
+        86
+      ],
+      "center": [
+        93,
+        498
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "win7",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        92,
+        419,
+        3,
+        33
+      ],
+      "center": [
+        93,
+        435
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "win8",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        697,
+        384,
+        40,
+        3
+      ],
+      "center": [
+        717,
+        385
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "win9",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        570,
+        383,
+        57,
+        3
+      ],
+      "center": [
+        598,
+        384
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "win10",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        155,
+        382,
+        38,
+        7
+      ],
+      "center": [
+        174,
+        385
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "win11",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        440,
+        340,
+        47,
+        4
+      ],
+      "center": [
+        463,
+        342
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "win12",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        585,
+        338,
+        30,
+        3
+      ],
+      "center": [
+        600,
+        339
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "win13",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        91,
+        337,
+        45,
+        10
+      ],
+      "center": [
+        113,
+        342
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "win14",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        691,
+        336,
+        51,
+        6
+      ],
+      "center": [
+        716,
+        339
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "win15",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        202,
+        333,
+        49,
+        3
+      ],
+      "center": [
+        226,
+        334
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "win16",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        446,
+        328,
+        38,
+        3
+      ],
+      "center": [
+        465,
+        329
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "win17",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        69,
+        320,
+        71,
+        4
+      ],
+      "center": [
+        104,
+        322
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "win18",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        558,
+        317,
+        55,
+        3
+      ],
+      "center": [
+        585,
+        318
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "win19",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        66,
+        302,
+        30,
+        3
+      ],
+      "center": [
+        81,
+        303
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "win20",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        547,
+        298,
+        33,
+        3
+      ],
+      "center": [
+        563,
+        299
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "win21",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        458,
+        294,
+        44,
+        3
+      ],
+      "center": [
+        480,
+        295
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "win22",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        631,
+        293,
+        58,
+        4
+      ],
+      "center": [
+        660,
+        295
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "win23",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        286,
+        293,
+        49,
+        4
+      ],
+      "center": [
+        310,
+        295
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "win24",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        59,
+        287,
+        40,
+        4
+      ],
+      "center": [
+        79,
+        289
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "win25",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        558,
+        278,
+        36,
+        3
+      ],
+      "center": [
+        576,
+        279
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "win26",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        391,
+        278,
+        33,
+        3
+      ],
+      "center": [
+        407,
+        279
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "win27",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        210,
+        236,
+        39,
+        5
+      ],
+      "center": [
+        229,
+        238
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "win28",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        79,
+        234,
+        54,
+        4
+      ],
+      "center": [
+        106,
+        236
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "win29",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        457,
+        233,
+        33,
+        3
+      ],
+      "center": [
+        473,
+        234
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "win30",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        714,
+        212,
+        33,
+        3
+      ],
+      "center": [
+        730,
+        213
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "win31",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        458,
+        205,
+        63,
+        6
+      ],
+      "center": [
+        489,
+        208
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "win32",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        756,
+        163,
+        3,
+        45
+      ],
+      "center": [
+        757,
+        185
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "win33",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        533,
+        161,
+        30,
+        3
+      ],
+      "center": [
+        548,
+        162
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "win34",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        291,
+        160,
+        123,
+        6
+      ],
+      "center": [
+        352,
+        163
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "win35",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        83,
+        153,
+        48,
+        6
+      ],
+      "center": [
+        107,
+        156
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "win36",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        201,
+        151,
+        47,
+        6
+      ],
+      "center": [
+        224,
+        154
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "win37",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        614,
+        143,
+        4,
+        51
+      ],
+      "center": [
+        616,
+        168
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "win38",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        575,
+        142,
+        4,
+        73
+      ],
+      "center": [
+        577,
+        178
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "win39",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        659,
+        129,
+        34,
+        3
+      ],
+      "center": [
+        676,
+        130
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "win40",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        543,
+        126,
+        39,
+        3
+      ],
+      "center": [
+        562,
+        127
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "win41",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        630,
+        122,
+        35,
+        3
+      ],
+      "center": [
+        647,
+        123
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "win42",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        291,
+        118,
+        122,
+        35
+      ],
+      "center": [
+        352,
+        135
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "win43",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        573,
+        110,
+        45,
+        5
+      ],
+      "center": [
+        595,
+        112
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "win44",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        621,
+        107,
+        58,
+        5
+      ],
+      "center": [
+        650,
+        109
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "win45",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        509,
+        107,
+        63,
+        5
+      ],
+      "center": [
+        540,
+        109
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "win46",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        61,
+        91,
+        4,
+        49
+      ],
+      "center": [
+        63,
+        115
+      ],
+      "confidence": 0.6
+    }
+  ],
+  "rooms": [
+    {
+      "id": "room1",
+      "polygon": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          599
+        ],
+        [
+          799,
+          599
+        ],
+        [
+          799,
+          0
+        ]
+      ],
+      "area_pixels": 478601.0,
+      "centroid": [
+        399,
+        299
+      ],
+      "label": null
+    }
+  ]
+}

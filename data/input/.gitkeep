@@ -1,0 +1,3 @@
+# Data directories for Floor Plan Parser
+# Place input images in data/input/
+# Results will be saved in data/output/

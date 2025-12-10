@@ -1,0 +1,105 @@
+# Floor Plan Parser - Конфигурация
+# Этот файл содержит настраиваемые параметры пайплайна обработки
+
+# Включение/выключение модулей
+detect_walls: true      # Детекция стен (основная функция)
+detect_doors: true      # Детекция дверей (бонус)
+detect_windows: true    # Детекция окон (бонус)
+detect_rooms: true      # Сегментация комнат (бонус)
+
+# Визуализация
+save_visualization: true
+visualization_line_thickness: 2
+
+# Формат вывода
+output_format: json     # json или geojson
+pretty_print: true      # Форматированный JSON
+
+# Параметры предобработки изображений
+preprocessor:
+  # Денойзинг (удаление шума)
+  denoise_strength: 10          # Сила денойзинга (0-30). Больше = сильнее сглаживание
+  denoise_template_window: 7    # Размер шаблонного окна
+  denoise_search_window: 21     # Размер области поиска
+  
+  # Бинаризация
+  binarize_method: adaptive     # adaptive (рекомендуется) или otsu
+  adaptive_block_size: 11       # Размер блока для адаптивной бинаризации (нечетное число)
+  adaptive_c: 2                 # Константа вычитания
+  
+  # Морфологические операции
+  morph_kernel_size: 3          # Размер ядра морфологии
+  morph_iterations: 1           # Количество итераций
+  
+  # Улучшение контраста
+  clahe_clip_limit: 2.0         # Лимит контрастности CLAHE
+  clahe_tile_grid_size: [8, 8]  # Размер сетки для CLAHE
+  
+  # Ресайз
+  max_dimension: 2000           # Максимальный размер стороны (null для отключения)
+
+# Параметры детектора стен
+wall_detector:
+  # Hough Transform
+  hough_rho: 1.0                # Разрешение аккумулятора (пиксели)
+  hough_theta: 0.01745329       # Разрешение угла (радианы, ~1 градус)
+  hough_threshold: 50           # Минимальное количество голосов
+  hough_min_line_length: 30     # Минимальная длина линии (пиксели)
+  hough_max_line_gap: 10        # Максимальный разрыв между сегментами
+  
+  # Фильтрация
+  min_wall_length: 20           # Минимальная длина стены
+  
+  # Кластеризация (объединение параллельных линий)
+  angle_threshold: 5.0          # Порог угла для параллельных линий (градусы)
+  distance_threshold: 15.0      # Порог расстояния между близкими линиями
+  
+  # Объединение коллинеарных сегментов
+  merge_gap_threshold: 20.0     # Максимальный разрыв для объединения
+  merge_angle_threshold: 3.0    # Порог угла для коллинеарности
+  
+  # Углы
+  corner_distance_threshold: 15.0  # Расстояние для определения угла
+
+# Параметры детектора дверей/окон
+feature_detector:
+  # Двери
+  door_min_width: 20
+  door_max_width: 150
+  door_min_height: 5
+  door_max_height: 50
+  door_arc_detection: true      # Искать дуги (обозначение открытия двери)
+  
+  # Окна
+  window_min_width: 30
+  window_max_width: 200
+  window_min_height: 5
+  window_max_height: 30
+  
+  # Общие
+  min_gap_length: 15            # Минимальная длина разрыва в стене
+  wall_thickness_estimate: 10   # Примерная толщина стены
+  
+  # Hough для дуг
+  circle_min_radius: 20
+  circle_max_radius: 80
+  circle_param1: 50
+  circle_param2: 30
+
+# Параметры сегментации комнат
+room_segmenter:
+  # Фильтрация по площади
+  min_room_area: 5000           # Минимальная площадь комнаты (пиксели²)
+  max_room_area: 1000000        # Максимальная площадь
+  
+  # Аппроксимация полигонов
+  approx_epsilon_ratio: 0.02    # Коэффициент упрощения контура
+  min_vertices: 4               # Минимум вершин полигона
+  max_vertices: 20              # Максимум вершин
+  
+  # Форма
+  min_solidity: 0.7             # Минимальная "солидность" (area/convex_hull)
+  
+  # Морфология
+  fill_holes_kernel: 5          # Ядро для заполнения дыр
+  close_gaps_kernel: 10         # Ядро для закрытия разрывов (двери)

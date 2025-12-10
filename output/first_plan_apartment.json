@@ -1,0 +1,316 @@
+{
+  "meta": {
+    "source": "first_plan_apartment.jpg",
+    "image_size": [
+      800,
+      600
+    ],
+    "processing_time_seconds": 0.089
+  },
+  "walls": [
+    {
+      "id": "w1",
+      "points": [
+        [
+          368,
+          231
+        ],
+        [
+          358,
+          162
+        ]
+      ],
+      "thickness": 11
+    },
+    {
+      "id": "w2",
+      "points": [
+        [
+          176,
+          589
+        ],
+        [
+          176,
+          38
+        ]
+      ],
+      "thickness": 10
+    },
+    {
+      "id": "w3",
+      "points": [
+        [
+          642,
+          504
+        ],
+        [
+          643,
+          244
+        ]
+      ],
+      "thickness": 11
+    },
+    {
+      "id": "w4",
+      "points": [
+        [
+          717,
+          587
+        ],
+        [
+          726,
+          144
+        ]
+      ],
+      "thickness": 10
+    },
+    {
+      "id": "w5",
+      "points": [
+        [
+          548,
+          484
+        ],
+        [
+          566,
+          365
+        ]
+      ],
+      "thickness": 18
+    },
+    {
+      "id": "w6",
+      "points": [
+        [
+          450,
+          495
+        ],
+        [
+          642,
+          483
+        ]
+      ],
+      "thickness": 12
+    },
+    {
+      "id": "w7",
+      "points": [
+        [
+          105,
+          589
+        ],
+        [
+          726,
+          587
+        ]
+      ],
+      "thickness": 13
+    },
+    {
+      "id": "w8",
+      "points": [
+        [
+          171,
+          37
+        ],
+        [
+          725,
+          37
+        ]
+      ],
+      "thickness": 11
+    },
+    {
+      "id": "w9",
+      "points": [
+        [
+          413,
+          421
+        ],
+        [
+          558,
+          421
+        ]
+      ],
+      "thickness": 25
+    },
+    {
+      "id": "w10",
+      "points": [
+        [
+          634,
+          232
+        ],
+        [
+          716,
+          232
+        ]
+      ],
+      "thickness": 11
+    },
+    {
+      "id": "w11",
+      "points": [
+        [
+          393,
+          403
+        ],
+        [
+          523,
+          403
+        ]
+      ]
+    },
+    {
+      "id": "w12",
+      "points": [
+        [
+          360,
+          160
+        ],
+        [
+          412,
+          160
+        ]
+      ]
+    },
+    {
+      "id": "w13",
+      "points": [
+        [
+          255,
+          306
+        ],
+        [
+          566,
+          310
+        ]
+      ],
+      "thickness": 13
+    },
+    {
+      "id": "w14",
+      "points": [
+        [
+          513,
+          297
+        ],
+        [
+          523,
+          419
+        ]
+      ],
+      "thickness": 12
+    },
+    {
+      "id": "w15",
+      "points": [
+        [
+          413,
+          49
+        ],
+        [
+          413,
+          494
+        ]
+      ],
+      "thickness": 11
+    }
+  ],
+  "doors": [],
+  "windows": [
+    {
+      "id": "win1",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        451,
+        492,
+        86,
+        4
+      ],
+      "center": [
+        494,
+        494
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "win2",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        177,
+        379,
+        10,
+        72
+      ],
+      "center": [
+        182,
+        415
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "win3",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        177,
+        177,
+        10,
+        72
+      ],
+      "center": [
+        182,
+        213
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "win4",
+      "type": "window",
+      "subtype": "standard",
+      "bbox": [
+        116,
+        70,
+        31,
+        3
+      ],
+      "center": [
+        131,
+        71
+      ],
+      "confidence": 0.6
+    }
+  ],
+  "rooms": [
+    {
+      "id": "room1",
+      "polygon": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          599
+        ],
+        [
+          799,
+          599
+        ],
+        [
+          799,
+          0
+        ]
+      ],
+      "area_pixels": 478601.0,
+      "centroid": [
+        399,
+        299
+      ],
+      "label": null
+    }
+  ]
+}

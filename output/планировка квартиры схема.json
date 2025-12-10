@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "source": "планировка квартиры схема.jpg",
+    "image_size": [
+      660,
+      440
+    ],
+    "processing_time_seconds": 0.095
+  },
+  "walls": [],
+  "doors": [],
+  "windows": [],
+  "rooms": [
+    {
+      "id": "room1",
+      "polygon": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          439
+        ],
+        [
+          659,
+          439
+        ],
+        [
+          659,
+          0
+        ]
+      ],
+      "area_pixels": 289301.0,
+      "centroid": [
+        329,
+        219
+      ],
+      "label": null
+    }
+  ]
+}
